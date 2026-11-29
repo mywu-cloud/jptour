@@ -1,5 +1,5 @@
 {
-  "latestFile": "2026-11-28.json",
-  "updatedAt": "2026-11-28",
+  "latestFile": "2026-11-29.json",
+  "updatedAt": "2026-11-29",
   "note": "Manifest so front-end can find newest koyo dataset without hardcoding date."
 }
