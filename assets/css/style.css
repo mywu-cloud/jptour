@@ -340,7 +340,7 @@ footer{border-top:1px solid var(--line);background:var(--ft-bg);color:var(--text
   background-size:56px 56px;mask-image:radial-gradient(ellipse 70% 80% at 70% 30%,#000 20%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse 70% 80% at 70% 30%,#000 20%,transparent 75%);
 }
 .hero-inner{position:relative;max-width:var(--maxw);margin:0 auto;padding:clamp(28px,4vw,48px) 20px clamp(40px,6vw,72px);display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:48px;align-items:start;}
-.hero-copy h1{font-family:var(--serif);font-weight:900;font-size:clamp(2.1rem,5.4vw,3.7rem);line-height:1.25;letter-spacing:.05em;margin:0;white-space:nowrap;}
+.hero-copy h1{font-family:var(--serif);font-weight:900;font-size:clamp(30px,4.4vw,50px);line-height:1.25;letter-spacing:.06em;margin:0;white-space:nowrap;}
 .hero-copy h1 em{font-style:normal;color:var(--accent);}
 .hero-copy .sub{margin:16px 0 0;color:var(--text-dim);font-size:clamp(.98rem,1.6vw,1.08rem);max-width:560px;}
 .hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px;}
