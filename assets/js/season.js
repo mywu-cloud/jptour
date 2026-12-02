@@ -5,8 +5,17 @@
   function applyTheme(t){
     if(t === 'light') root.setAttribute('data-theme', 'light'); else root.removeAttribute('data-theme');
     var meta = document.querySelector('meta[name="theme-color"]');
-    if(meta) meta.setAttribute('content', t === 'light' ? '#f6f3ec' : '#101726');
+    if(meta) meta.setAttribute('content', t === 'light' ? '#F7F3EB' : '#0C1620');
   }
+  // 從旅途工具列跨站進來時沿用上一站的深淺色（?theme=dark|light）
+  try{
+    var q = new URLSearchParams(location.search), qp = q.get('theme');
+    if(qp === 'dark' || qp === 'light'){
+      localStorage.setItem('jptour-theme', qp);
+      q.delete('theme');
+      history.replaceState(null, '', location.pathname + (q.toString() ? '?' + q : '') + location.hash);
+    }
+  }catch(e){}
   applyTheme(savedTheme() === 'dark' ? 'dark' : 'light');
 
   // 季節強調色：頁面已指定 season-* 時尊重頁面（例：紅葉頁固定秋色）

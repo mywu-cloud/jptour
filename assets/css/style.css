@@ -3,61 +3,64 @@
    濃紺底 × 季節強調色 × 明朝標題 × 路線圖元素（承襲 japan-travel-site-blueprint）
    ========================================================================== */
 :root{
-  --ink:#101726;        /* 濃紺・頁面底色 */
-  --ink-2:#161f36;      /* 區塊底色 */
-  --ink-3:#1f2945;      /* 卡片浮起 */
-  --ink-4:#28345a;
-  --line:#2c385c;       /* 分隔線 */
+  /* 三站共用基調（旅途 Travel Suite）：藍染夜色 × 鳥居朱 × 和紙 */
+  --ink:#0C1620;        /* 夜の藍・頁面底色 */
+  --ink-2:#121E2A;      /* 區塊底色 */
+  --ink-3:#172636;      /* 卡片浮起 */
+  --ink-4:#1E3044;
+  --line:#26384A;       /* 分隔線 */
   --line-soft:rgba(255,255,255,.07);
   --momiji:#e05a47;     /* 紅葉 */
   --sakura:#f08fab;     /* 櫻 */
   --matsuba:#7fae8f;    /* 松葉 */
-  --sora:#7fb6e0;       /* 空 */
+  --sora:#8EB6DE;       /* 空（藍染淺） */
   --kincha:#d9a441;     /* 金茶・次強調 */
-  --text:#ece7dc;       /* 白練 */
-  --text-dim:#a3abc4;
-  --text-mute:#79829e;
+  --text:#ECE6DA;       /* 白練 */
+  --text-dim:#B2BCC3;
+  --text-mute:#7F8B93;
   --accent:var(--momiji);
   --accent-soft:rgba(224,90,71,.14);
   --card-bg:var(--ink-2);
-  --radius:14px;
+  --radius:16px;
   --radius-sm:8px;
   --shadow:0 10px 30px rgba(0,0,0,.28);
   --hd-h:64px;
-  --serif:'Zen Old Mincho','Noto Serif TC','Hiragino Mincho ProN',serif;
-  --sans:'Noto Sans TC','PingFang TC','Hiragino Sans','Microsoft JhengHei',sans-serif;
+  --serif:'Noto Serif TC','Noto Serif CJK TC','Hiragino Mincho ProN','PMingLiU',serif;
+  --num:'Outfit','Noto Sans TC',sans-serif;
+  --torii:#C23B2C;
+  --sans:'Noto Sans TC','Noto Sans CJK TC','PingFang TC','Hiragino Sans','Microsoft JhengHei',sans-serif;
   --mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
   --maxw:1120px;
   --strong:#fff;
-  --hd-bg:rgba(16,23,38,.86);
-  --nav-bg:rgba(16,23,38,.98);
-  --chip-bg:rgba(22,31,54,.9);
-  --ft-bg:rgba(10,15,26,.6);
-  --map-bg:#0d1322;
+  --hd-bg:rgba(12,22,32,.86);
+  --nav-bg:rgba(12,22,32,.98);
+  --chip-bg:rgba(18,30,42,.9);
+  --ft-bg:rgba(8,15,22,.6);
+  --map-bg:#0A131C;
   color-scheme:dark;
 }
 /* ---------- 淺色主題（和紙白） ---------- */
 html[data-theme="light"]{
-  --ink:#f6f3ec;
-  --ink-2:#ffffff;
-  --ink-3:#fbf9f4;
-  --ink-4:#efe9dd;
-  --line:#e2dbcc;
+  --ink:#F7F3EB;        /* 和紙 */
+  --ink-2:#FFFDF9;
+  --ink-3:#FBF8F2;
+  --ink-4:#EEE7D8;
+  --line:#E3D9C6;
   --line-soft:rgba(30,35,50,.07);
-  --momiji:#c8432e;
+  --momiji:#C23B2C;
   --sakura:#d2557a;
   --matsuba:#3d8657;
-  --sora:#2c6fa8;
+  --sora:#2B4C6F;
   --kincha:#9c6a12;
-  --text:#1c2232;
-  --text-dim:#4c546b;
-  --text-mute:#7a8197;
-  --shadow:0 8px 24px rgba(40,35,20,.08);
-  --strong:#11151f;
-  --hd-bg:rgba(246,243,236,.88);
-  --nav-bg:rgba(246,243,236,.98);
-  --chip-bg:rgba(255,255,255,.92);
-  --ft-bg:#efe9dd;
+  --text:#16222B;
+  --text-dim:#4E5D66;
+  --text-mute:#8A969C;
+  --shadow:0 1px 2px rgba(22,34,43,.05),0 12px 32px -14px rgba(22,34,43,.22);
+  --strong:#0F1A22;
+  --hd-bg:rgba(247,243,235,.88);
+  --nav-bg:rgba(247,243,235,.98);
+  --chip-bg:rgba(255,253,249,.92);
+  --ft-bg:#EEE7D8;
   --map-bg:#e9e5dc;
   color-scheme:light;
 }
@@ -95,12 +98,12 @@ header{
 header .logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--text);flex-shrink:0;}
 header .logo:hover{text-decoration:none;}
 .logo-mark{
-  width:36px;height:36px;border-radius:50%;display:grid;place-items:center;
-  font-family:var(--serif);font-weight:900;font-size:18px;color:#fff;background:var(--accent);
-  box-shadow:0 0 0 3px var(--ink),0 0 0 4px var(--accent);
+  width:36px;height:36px;border-radius:10px;display:grid;place-items:center;
+  font-family:var(--serif);font-weight:900;font-size:18px;color:#fff;background:var(--torii);
+  box-shadow:0 8px 18px -8px rgba(194,59,44,.9);
 }
 .logo-text{display:flex;flex-direction:column;line-height:1.15;font-family:var(--serif);font-weight:700;font-size:1.06rem;letter-spacing:.06em;}
-.logo-text small{font-family:var(--mono);font-weight:400;font-size:.6rem;letter-spacing:.28em;color:var(--text-mute);margin-top:3px;}
+.logo-text small{font-family:var(--num);font-weight:600;font-size:.62rem;letter-spacing:.32em;color:var(--text-mute);margin-top:3px;}
 .site-nav{display:flex;align-items:center;gap:2px;}
 .site-nav a{
   position:relative;color:var(--text-dim);text-decoration:none;font-size:.9rem;
@@ -121,7 +124,7 @@ header .logo:hover{text-decoration:none;}
 @media (max-width:900px){
   .nav-toggle{display:block;}
   .site-nav{
-    position:fixed;top:var(--hd-h);left:0;right:0;flex-direction:column;align-items:stretch;gap:0;
+    position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;
     padding:10px 16px 20px;background:var(--nav-bg);border-bottom:1px solid var(--line);
     transform:translateY(-8px);opacity:0;visibility:hidden;transition:opacity .2s,transform .2s,visibility .2s;
     max-height:calc(100dvh - var(--hd-h));overflow-y:auto;
@@ -468,11 +471,13 @@ html:not([data-theme="light"]) .leaflet-tile-pane{filter:invert(1) hue-rotate(18
 
 /* ---------- 深／淺切換按鈕 ---------- */
 .hd-actions{display:flex;align-items:center;gap:8px;order:3;}
-.theme-toggle{width:42px;height:42px;border:1px solid var(--line);border-radius:10px;background:transparent;color:var(--text);cursor:pointer;display:grid;place-items:center;font-size:1.1rem;line-height:1;transition:border-color .2s,background .2s;}
+.theme-toggle{width:40px;height:40px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--text);cursor:pointer;display:grid;place-items:center;font-size:1.1rem;line-height:1;transition:border-color .2s,background .2s;}
 .theme-toggle:hover{border-color:var(--accent);background:var(--line-soft);}
-.theme-toggle .ic-sun{display:none;}
-html[data-theme="light"] .theme-toggle .ic-sun{display:inline;}
-html[data-theme="light"] .theme-toggle .ic-moon{display:none;}
+.theme-toggle svg{width:18px;height:18px;display:block;}
+/* 圖示 = 點下去會切換到的模式（與旅宿、機票雷達一致）：淺色時顯示月亮、深色時顯示太陽 */
+.theme-toggle .ic-moon{display:none;}
+html[data-theme="light"] .theme-toggle .ic-moon{display:inline;}
+html[data-theme="light"] .theme-toggle .ic-sun{display:none;}
 @media (min-width:901px){.site-nav{order:2;margin-left:auto;}.hd-actions{margin-left:4px;}}
 /* 淺色主題細節 */
 html[data-theme="light"] body{background:radial-gradient(ellipse 900px 520px at 90% -8%, var(--accent-soft), transparent 62%),radial-gradient(ellipse 700px 420px at -5% 105%, rgba(156,106,18,.06), transparent 60%),var(--ink);background-attachment:fixed;}

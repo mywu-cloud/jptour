@@ -204,5 +204,6 @@ Astro + Cloudflare Pages           Cloudflare Workers
 
 ## 9. 工作慣例
 
-- 全站支援深色／淺色背景切換(右上角 🌙/☀️ 按鈕,選擇存於 localStorage `jptour-theme`),**第一次進站預設淺色**;設計系統變數見 `assets/css/style.css`(`:root` 為深色、`html[data-theme="light"]` 為淺色覆寫),新增樣式需同時顧及兩種主題
+- 全站支援深色／淺色背景切換(右上角月亮／太陽 SVG 按鈕,圖示代表「點下去切換到的模式」,選擇存於 localStorage `jptour-theme`;網址帶 `?theme=dark|light` 時會沿用並寫入),**第一次進站預設淺色**;設計系統變數見 `assets/css/style.css`(`:root` 為深色、`html[data-theme="light"]` 為淺色覆寫),新增樣式需同時顧及兩種主題
+- **三站共用外觀(旅途 Travel Suite)**:本站與 `mywu-cloud/flights`(機票雷達)、`mywu-cloud/jpstay`(旅宿)共用同一套基調 — 淺色和紙 `#F7F3EB`/深色夜藍 `#0C1620`、藍染 `#2B4C6F`、鳥居朱 `#C23B2C`、標題 Noto Serif TC、數字 Outfit、圓角方形朱紅品牌標誌。頁首最上方的「旅途工具列」由 `assets/css/suite.css` + `assets/js/suite.js` 提供,三個 repo 各存一份相同檔案,**修改時需三站同步**
 - 交付前確保是 production-ready,而非草稿
