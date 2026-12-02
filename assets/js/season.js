@@ -1,5 +1,5 @@
 (function(){
-  // 深／淺背景：記住使用者選擇，預設深色
+  // 深／淺背景：記住使用者選擇，第一次進站預設淺色
   var root = document.documentElement;
   function savedTheme(){ try{ return localStorage.getItem('jptour-theme'); }catch(e){ return null; } }
   function applyTheme(t){
@@ -7,7 +7,7 @@
     var meta = document.querySelector('meta[name="theme-color"]');
     if(meta) meta.setAttribute('content', t === 'light' ? '#f6f3ec' : '#101726');
   }
-  applyTheme(savedTheme() === 'light' ? 'light' : 'dark');
+  applyTheme(savedTheme() === 'dark' ? 'dark' : 'light');
 
   // 季節強調色：頁面已指定 season-* 時尊重頁面（例：紅葉頁固定秋色）
   var b = document.body;
