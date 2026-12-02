@@ -204,5 +204,5 @@ Astro + Cloudflare Pages           Cloudflare Workers
 
 ## 9. 工作慣例
 
-- 深色主題為預設美學風格(與其他儀表板專案一致)
+- 全站支援深色／淺色背景切換(右上角 🌙/☀️ 按鈕,選擇存於 localStorage `jptour-theme`),**第一次進站預設淺色**;設計系統變數見 `assets/css/style.css`(`:root` 為深色、`html[data-theme="light"]` 為淺色覆寫),新增樣式需同時顧及兩種主題
 - 交付前確保是 production-ready,而非草稿
