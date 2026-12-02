@@ -3,57 +3,171 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>日本旅遊情報站 - 日本自由行情報平台</title>
-<meta name="description" content="以季節、地區、交通三軸為核心的日本自由行情報平台。">
+<title>日本旅遊情報站 - 季節與地域的旅行羅盤｜紅葉前線・櫻花前線・周遊券</title>
+<meta name="description" content="以季節、地區、交通三軸為核心的日本自由行情報平台：每日更新紅葉前線、櫻花開花前線、周遊券介紹、機場交通與旅費預算計算機。">
+<meta property="og:title" content="日本旅遊情報站 — 季節與地域的旅行羅盤">
+<meta property="og:description" content="每日更新紅葉前線、櫻花前線，加上周遊券、機場交通、旅費預算工具，給台灣自由行旅客的日本情報站。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jptour.pages.dev/">
+<meta name="theme-color" content="#101726">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@500;700;900&family=Noto+Sans+TC:wght@300;400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/style.css">
 </head>
-<body>
+<body class="home">
 <script src="/assets/js/season.js"></script>
 <header>
-<a class="logo" href="/">日本旅遊情報站</a>
-<nav>
-<a href="/seasons/koyo/">紅葉前線</a>
-<a href="/seasons/sakura/">櫻花前線</a>
-<a href="/transport/pass-finder/">周遊券介紹</a>
-<a href="/transport/airport-access/">機場交通</a>
-<a href="/tools/budget/">預算計算</a>
+<div class="hd-inner">
+<a class="logo" href="/" aria-label="日本旅遊情報站 首頁"><span class="logo-mark">旅</span><span class="logo-text">日本旅遊情報站<small>SEASON FRONTIER</small></span></a>
+<button class="nav-toggle" type="button" aria-label="開啟選單" aria-expanded="false" aria-controls="site-nav"><span></span></button>
+<nav class="site-nav" id="site-nav" aria-label="主選單">
+<a href="/seasons/koyo/">🍁 紅葉前線</a>
+<a href="/seasons/sakura/">🌸 櫻花前線</a>
+<a href="/regions/hokuriku/">🗾 地區指南</a>
+<a href="/transport/pass-finder/">🎫 周遊券</a>
+<a href="/transport/airport-access/">✈️ 機場交通</a>
+<a href="/tools/budget/">💰 預算計算</a>
 </nav>
+</div>
 </header>
 <main>
-<div class="hero">
-<h1>季節與地域的旅行羅盤</h1>
-<p>日本旅遊情報站，提供日本旅遊紅葉季、櫻花季、周遊券等資訊，給喜愛日本旅遊人士參考。</p>
+
+<section class="home-hero">
+<div class="hero-inner">
+<div class="hero-copy">
+<p class="eyebrow">Season Frontier · 2026</p>
+<h1>季節與地域的<br>旅行<em>羅盤</em></h1>
+<p class="sub">給台灣自由行旅客的日本情報站。每日自動更新紅葉與櫻花前線，再加上周遊券、機場交通與旅費試算工具，讓你在對的季節、走對的路線。</p>
+<div class="hero-cta">
+<a class="btn btn-primary" href="/seasons/koyo/">🍁 看紅葉前線</a>
+<a class="btn btn-ghost" href="/seasons/sakura/">🌸 櫻花前線</a>
 </div>
-<div class="grid">
-<a class="tool-card" href="/seasons/koyo/">
-<div class="icon">🍁</div>
-<h3>紅葉前線 <span class="badge">MVP</span></h3>
-<p>全國46都道府県例年見頃資料彙整，依地理區域分類，掌握全日本紅葉最前線。</p>
-</a>
-<a class="tool-card" href="/seasons/sakura/">
-<div class="icon">🌸</div>
-<h3>櫻花前線 <span class="badge">Phase 2 開發中</span></h3>
-<p>全國都道府縣城市 2010~2026年櫻花情報。</p>
-</a>
-<a class="tool-card" href="/transport/pass-finder/">
-<div class="icon">🎫</div>
-<h3>周遊券介紹 <span class="badge">MVP</span></h3>
-<p>認識日本各家鐵路周遊券的天數、票價與涵蓋範圍。</p>
-</a>
-<a class="tool-card" href="/transport/airport-access/">
-<div class="icon">✈️</div>
-<h3>機場交通 <span class="badge">MVP</span></h3>
-<p>成田、關西、中部等機場往市區的交通方式、車程與適用周遊券整理。</p>
-</a>
-<a class="tool-card" href="/tools/budget/">
-<div class="icon">💰</div>
-<h3>旅費預算計算機 <span class="badge">MVP</span></h3>
-<p>天數、住宿、機票試算，即時匯率換算台幣。</p>
-</a>
+<div class="hero-meta">
+<div><b>46</b>都道府県</div>
+<div><b id="m-spots">1,200+</b>賞楓景點</div>
+<div><b>06:00</b>JST 每日更新</div>
 </div>
+</div>
+
+<aside class="live-panel" aria-live="polite">
+<div class="live-head"><h2>🍁 今日紅葉現況</h2><span class="live-dot">LIVE</span></div>
+<div class="live-big"><b id="lv-peak">—</b><span>處景點正值見頃</span></div>
+<div class="live-bar" id="lv-bar"></div>
+<div class="live-legend" id="lv-legend"></div>
+<div class="live-top"><h3>見頃景點最多的縣</h3><ol id="lv-top"><li>資料載入中…</li></ol></div>
+<div class="live-foot"><span id="lv-date">—</span><a href="/seasons/koyo/">完整地圖 →</a></div>
+</aside>
+</div>
+<div class="tate" aria-hidden="true">季節と地域を結ぶ旅の羅針盤</div>
+</section>
+
+<section class="sec" aria-labelledby="h-season">
+<div class="sec-head">
+<div><p class="eyebrow">Seasons</p><h2 id="h-season">四季前線</h2></div>
+<p>日本旅遊高度季節化。跟著前線走，掌握每個季節的最佳觀賞時機。</p>
+</div>
+<div class="season-grid">
+<a class="season-card s-spring" data-kanji="春" data-season="spring" href="/seasons/sakura/">
+<span class="mon">MAR — MAY</span><h3>🌸 櫻花前線</h3>
+<p>全國 46 個觀測點、2010–2026 年開花與滿開紀錄，播放花期互動地圖。</p>
+<span class="go">查看前線 →</span>
+</a>
+<div class="season-card s-summer soon" data-kanji="夏" data-season="summer">
+<span class="mon">JUN — AUG</span><h3>🎆 花火大會</h3>
+<p>全國花火大會月曆與交通攻略，規劃中。</p>
+<span class="go"><span class="badge muted">COMING SOON</span></span>
+</div>
+<a class="season-card s-autumn" data-kanji="秋" data-season="autumn" href="/seasons/koyo/">
+<span class="mon">SEP — DEC</span><h3>🍁 紅葉前線</h3>
+<p>約 1,200 處景點色づき狀況與見頃預測，每日自動更新。</p>
+<span class="go">查看前線 →</span>
+</a>
+<div class="season-card s-winter soon" data-kanji="冬" data-season="winter">
+<span class="mon">DEC — FEB</span><h3>❄️ 雪祭・滑雪</h3>
+<p>北海道、東北雪祭與滑雪場季節情報，規劃中。</p>
+<span class="go"><span class="badge muted">COMING SOON</span></span>
+</div>
+</div>
+</section>
+
+<section class="sec" aria-labelledby="h-route">
+<div class="sec-head">
+<div><p class="eyebrow">Route Map</p><h2 id="h-route">旅行工具路線圖</h2></div>
+<p>工具優先、內容其次 — 從季節情報、交通到預算，一條路線走完行前準備。</p>
+</div>
+<div class="routes">
+<div class="route" style="--rl:var(--momiji)">
+<div class="route-title"><span class="ln">S</span><h3>季節前線線<small>SEASONS LINE</small></h3></div>
+<ul class="stops">
+<li><a href="/seasons/koyo/"><span>紅葉前線<span class="desc">色づき狀況・見頃預測・主要城市預測表</span></span><span class="badge tag">每日更新</span></a></li>
+<li><a href="/seasons/sakura/"><span>櫻花前線<span class="desc">開花／滿開歷史紀錄與花期動畫</span></span><span class="badge tag">互動地圖</span></a></li>
+<li class="off"><span class="stop">花火大會月曆・雪祭<span class="badge muted tag">規劃中</span></span></li>
+</ul>
+</div>
+<div class="route" style="--rl:var(--kincha)">
+<div class="route-title"><span class="ln">T</span><h3>交通工具線<small>TRANSPORT LINE</small></h3></div>
+<ul class="stops">
+<li><a href="/transport/pass-finder/"><span>周遊券介紹<span class="desc">JR 東日本、西日本、九州常見周遊券比較</span></span></a></li>
+<li><a href="/transport/airport-access/"><span>機場交通<span class="desc">成田、關西、中部等機場進市區方式</span></span></a></li>
+<li class="off"><span class="stop">IC 卡與市內交通<span class="badge muted tag">規劃中</span></span></li>
+</ul>
+</div>
+<div class="route" style="--rl:var(--matsuba)">
+<div class="route-title"><span class="ln">R</span><h3>地區指南線<small>REGIONS LINE</small></h3></div>
+<ul class="stops">
+<li><a href="/regions/hokuriku/"><span>北陸・昇龍道<span class="desc">交通進出・紅葉見頃・住宿建議</span></span></a></li>
+<li><a href="/regions/kansai/"><span>關西<span class="desc">京阪神奈・紅葉名所密度最高</span></span></a></li>
+<li><a href="#h-region"><span>全部 10 大地區 ↓</span></a></li>
+</ul>
+</div>
+<div class="route" style="--rl:var(--sora)">
+<div class="route-title"><span class="ln">U</span><h3>實用工具線<small>TOOLS LINE</small></h3></div>
+<ul class="stops">
+<li><a href="/tools/budget/"><span>旅費預算計算機<span class="desc">天數、住宿、機票試算＋即時匯率</span></span></a></li>
+<li class="off"><span class="stop">即時匯率・天氣穿搭<span class="badge muted tag">規劃中</span></span></li>
+<li class="off"><span class="stop">行前清單<span class="badge muted tag">規劃中</span></span></li>
+</ul>
+</div>
+</div>
+</section>
+
+<section class="sec" aria-labelledby="h-region">
+<div class="sec-head">
+<div><p class="eyebrow">Regions</p><h2 id="h-region">地區指南</h2></div>
+<p>以廣域周遊路線組織內容，對應台灣旅客多點進出的習慣。</p>
+</div>
+<div class="region-grid">
+<a class="region-card" href="/regions/hokkaido/"><span class="en">Hokkaido</span><span class="jp">北海道</span><span class="pf">札幌・函館・旭川</span></a>
+<a class="region-card" href="/regions/tohoku/"><span class="en">Tohoku</span><span class="jp">東北</span><span class="pf">青森・宮城・山形 等六縣</span></a>
+<a class="region-card" href="/regions/kanto/"><span class="en">Kanto</span><span class="jp">關東</span><span class="pf">東京・神奈川・栃木 等</span></a>
+<a class="region-card" href="/regions/koshinetsu/"><span class="en">Koshinetsu</span><span class="jp">甲信越</span><span class="pf">山梨・長野・新潟</span></a>
+<a class="region-card" href="/regions/hokuriku/"><span class="en">Hokuriku</span><span class="jp">北陸</span><span class="pf">富山・石川・福井</span></a>
+<a class="region-card" href="/regions/tokai/"><span class="en">Tokai</span><span class="jp">東海</span><span class="pf">愛知・岐阜・静岡・三重</span></a>
+<a class="region-card" href="/regions/kansai/"><span class="en">Kansai</span><span class="jp">關西</span><span class="pf">京都・大阪・兵庫・奈良 等</span></a>
+<a class="region-card" href="/regions/chugoku/"><span class="en">Chugoku</span><span class="jp">中國</span><span class="pf">廣島・岡山・山口 等</span></a>
+<a class="region-card" href="/regions/shikoku/"><span class="en">Shikoku</span><span class="jp">四國</span><span class="pf">香川・愛媛・德島・高知</span></a>
+<a class="region-card" href="/regions/kyushu/"><span class="en">Kyushu</span><span class="jp">九州</span><span class="pf">福岡・熊本・鹿兒島 等</span></a>
+</div>
+</section>
+
+<section class="about-strip" aria-label="關於本站">
+<div class="about-box">
+<div><span class="k">01 · DATA</span><h3>自動化資料管線</h3><p>GitHub Actions 每日抓取季節前線事實資料，依日期分檔保存歷史。</p></div>
+<div><span class="k">02 · SOURCES</span><h3>只取事實、標明來源</h3><p>僅擷取日期、狀態、座標等事實資料，不轉載文章與照片。</p></div>
+<div><span class="k">03 · NOTE</span><h3>僅供規劃參考</h3><p>見頃與花期受天候影響，出發前請以各景點與交通業者官方公告為準。</p></div>
+</div>
+</section>
+
 </main>
 <footer>
-Season Frontier - 季節と地域を結ぶ旅の羅針盤 | <a href="https://github.com/mywu-cloud/jptour" style="color:inherit;">GitHub</a>
+<div class="ft-inner">
+<div class="ft-brand"><b>日本旅遊情報站</b><p>季節と地域を結ぶ旅の羅針盤 — 以季節、地區、交通三軸整理日本自由行情報。資料僅供行程規劃參考，出發前請以官方公告為準。</p></div>
+<div class="ft-col"><h4>SEASONS</h4><a href="/seasons/koyo/">紅葉前線</a><a href="/seasons/sakura/">櫻花前線</a></div>
+<div class="ft-col"><h4>TRAVEL</h4><a href="/regions/hokuriku/">地區指南</a><a href="/transport/pass-finder/">周遊券介紹</a><a href="/transport/airport-access/">機場交通</a><a href="/tools/budget/">預算計算機</a></div>
+</div>
+<div class="ft-bottom"><span>© 2026 Season Frontier</span><a href="https://github.com/mywu-cloud/jptour" target="_blank" rel="noopener">GitHub</a></div>
 </footer>
+<script src="/assets/js/home.js"></script>
 </body>
 </html>

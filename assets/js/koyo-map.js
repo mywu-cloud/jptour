@@ -63,15 +63,15 @@ function renderMap(data){
   var spots = (data.wnSpots || []).filter(function(s){ return s.lat && s.lng; });
   if(!wrap || !spots.length || typeof L === 'undefined'){ if(wrap) wrap.style.display = 'none'; return; }
   var map = L.map('koyo-map', { preferCanvas: true, scrollWheelZoom: false }).setView([36.5, 137.5], 5);
-  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-    maxZoom: 15, attribution: '&copy; OpenStreetMap contributors'
+  L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
+    maxZoom: 15, subdomains: 'abcd', attribution: '&copy; OpenStreetMap contributors &copy; CARTO'
   }).addTo(map);
   var layers = {};
   MAP_ORDER.forEach(function(st){ layers[st] = L.layerGroup().addTo(map); });
   spots.forEach(function(s){
     var st = layers[s.status] ? s.status : '未提供';
     L.circleMarker([s.lat, s.lng], {
-      radius: st === '見頃' ? 6 : 4.5, weight: 1, color: '#fff', fillColor: STATUS_COLOR[st], fillOpacity: .9
+      radius: st === '見頃' ? 6 : 4.5, weight: 1, color: 'rgba(255,255,255,.7)', fillColor: STATUS_COLOR[st], fillOpacity: .9
     }).bindPopup(
       '<strong>' + esc(s.name) + '</strong><br>' + esc(s.pref) + ' ' + esc(s.city) + '<br>' +
       '狀態：' + esc(STATUS_ZH[st]) + (s.statusRaw && s.statusRaw !== s.status && s.statusRaw !== 'まだ' ? '（' + esc(s.statusRaw) + '）' : '') + '<br>' +

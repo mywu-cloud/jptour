@@ -5,21 +5,30 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>北陸地區指南 | 日本旅遊情報站</title>
 <meta name="description" content="北陸地區旅遊指南：交通進出、紅葉見頃彙整、住宿建議。">
+<meta name="theme-color" content="#101726">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@500;700;900&family=Noto+Sans+TC:wght@300;400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/style.css">
 </head>
 <body>
 <script src="/assets/js/season.js"></script>
 <header>
-<a class="logo" href="/">日本旅遊情報站</a>
-<nav>
-<a href="/seasons/koyo/">紅葉前線</a>
-<a href="/seasons/sakura/">櫻花前線</a>
-<a href="/transport/pass-finder/">周遊券介紹</a>
-<a href="/transport/airport-access/">機場交通</a>
-<a href="/tools/budget/">預算計算</a>
+<div class="hd-inner">
+<a class="logo" href="/" aria-label="日本旅遊情報站 首頁"><span class="logo-mark">旅</span><span class="logo-text">日本旅遊情報站<small>SEASON FRONTIER</small></span></a>
+<button class="nav-toggle" type="button" aria-label="開啟選單" aria-expanded="false" aria-controls="site-nav"><span></span></button>
+<nav class="site-nav" id="site-nav" aria-label="主選單">
+<a href="/seasons/koyo/">🍁 紅葉前線</a>
+<a href="/seasons/sakura/">🌸 櫻花前線</a>
+<a href="/regions/hokuriku/">🗾 地區指南</a>
+<a href="/transport/pass-finder/">🎫 周遊券</a>
+<a href="/transport/airport-access/">✈️ 機場交通</a>
+<a href="/tools/budget/">💰 預算計算</a>
 </nav>
+</div>
 </header>
 <main>
+<p class="eyebrow">REGION GUIDE · HOKURIKU</p>
 <h1>北陸 Hokuriku</h1>
 <p>北陸三縣面向日本海，以立山黑部、金澤兼六園等山岳與庭園景觀聞名，紅葉見頃約在10月中旬至12月上旬之間，是關西、中部旅客熱門的賞楓延伸路線。</p>
 <div class="anchor-nav">
@@ -41,8 +50,19 @@
 <h2>住宿建議</h2>
 <p>金澤市區（近江町、片町）交通便利且景點集中，適合作為北陸旅遊主要基地；富山、福井可安排一晚深度停留，體驗黑部峽谷與越前海岸景觀。</p>
 </div>
+<div class="card region-switch">
+<h2>其他地區指南</h2>
+<div class="anchor-nav" style="position:static;margin:0"><a href="/regions/hokkaido/">北海道</a><a href="/regions/tohoku/">東北</a><a href="/regions/kanto/">關東</a><a href="/regions/koshinetsu/">甲信越</a><a href="/regions/hokuriku/" aria-current="page">北陸</a><a href="/regions/tokai/">東海</a><a href="/regions/kansai/">關西</a><a href="/regions/chugoku/">中國</a><a href="/regions/shikoku/">四國</a><a href="/regions/kyushu/">九州</a></div>
+</div>
 </main>
-<footer>Season Frontier - 季節と地域を結ぶ旅の羅針盤</footer>
+<footer>
+<div class="ft-inner">
+<div class="ft-brand"><b>日本旅遊情報站</b><p>季節と地域を結ぶ旅の羅針盤 — 以季節、地區、交通三軸整理日本自由行情報。資料僅供行程規劃參考，出發前請以官方公告為準。</p></div>
+<div class="ft-col"><h4>SEASONS</h4><a href="/seasons/koyo/">紅葉前線</a><a href="/seasons/sakura/">櫻花前線</a></div>
+<div class="ft-col"><h4>TRAVEL</h4><a href="/regions/hokuriku/">地區指南</a><a href="/transport/pass-finder/">周遊券介紹</a><a href="/transport/airport-access/">機場交通</a><a href="/tools/budget/">預算計算機</a></div>
+</div>
+<div class="ft-bottom"><span>© 2026 Season Frontier</span><a href="https://github.com/mywu-cloud/jptour" target="_blank" rel="noopener">GitHub</a></div>
+</footer>
 <script src="/assets/js/region-guide.js"></script>
 </body>
 </html>
