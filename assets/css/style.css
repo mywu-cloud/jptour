@@ -431,3 +431,5 @@ a.season-card:hover::after{opacity:.2;transform:scale(1.05);}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important;}}
 .region-switch .anchor-nav a[aria-current="page"]{background:var(--accent);border-color:var(--accent);color:#fff;}
 @media (max-width:600px){.region-switch .anchor-nav{flex-wrap:wrap;margin:0;padding:0;}}
+/* OSM 圖磚深色化（免金鑰） */
+.leaflet-tile-pane{filter:invert(1) hue-rotate(180deg) brightness(.92) contrast(.88) saturate(.35);}

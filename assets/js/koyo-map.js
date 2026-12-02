@@ -63,8 +63,8 @@ function renderMap(data){
   var spots = (data.wnSpots || []).filter(function(s){ return s.lat && s.lng; });
   if(!wrap || !spots.length || typeof L === 'undefined'){ if(wrap) wrap.style.display = 'none'; return; }
   var map = L.map('koyo-map', { preferCanvas: true, scrollWheelZoom: false }).setView([36.5, 137.5], 5);
-  L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
-    maxZoom: 15, subdomains: 'abcd', attribution: '&copy; OpenStreetMap contributors &copy; CARTO'
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    maxZoom: 15, attribution: '&copy; OpenStreetMap contributors'
   }).addTo(map);
   var layers = {};
   MAP_ORDER.forEach(function(st){ layers[st] = L.layerGroup().addTo(map); });
