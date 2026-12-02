@@ -1,4 +1,14 @@
 (function(){
+  // 深／淺背景：記住使用者選擇，預設深色
+  var root = document.documentElement;
+  function savedTheme(){ try{ return localStorage.getItem('jptour-theme'); }catch(e){ return null; } }
+  function applyTheme(t){
+    if(t === 'light') root.setAttribute('data-theme', 'light'); else root.removeAttribute('data-theme');
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if(meta) meta.setAttribute('content', t === 'light' ? '#f6f3ec' : '#101726');
+  }
+  applyTheme(savedTheme() === 'light' ? 'light' : 'dark');
+
   // 季節強調色：頁面已指定 season-* 時尊重頁面（例：紅葉頁固定秋色）
   var b = document.body;
   if(!/\bseason-/.test(b.className)){
@@ -10,7 +20,26 @@
     b.classList.add('season-' + season);
   }
 
+  function initTheme(){
+    var tb = document.querySelector('.theme-toggle');
+    if(!tb) return;
+    function sync(){
+      var light = root.getAttribute('data-theme') === 'light';
+      tb.setAttribute('aria-pressed', light ? 'true' : 'false');
+      tb.title = light ? '切換為深色背景' : '切換為淺色背景';
+      tb.setAttribute('aria-label', tb.title);
+    }
+    sync();
+    tb.addEventListener('click', function(){
+      var next = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+      applyTheme(next);
+      try{ localStorage.setItem('jptour-theme', next); }catch(e){}
+      sync();
+    });
+  }
+
   function initNav(){
+    initTheme();
     var header = document.querySelector('header');
     var btn = document.querySelector('.nav-toggle');
     var nav = document.querySelector('.site-nav');
